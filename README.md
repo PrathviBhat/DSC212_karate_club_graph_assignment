@@ -1,3 +1,5 @@
+OBSERVATIONS
+
 Based on the code, which applies spectral clustering to the Zachary's Karate Club graph to iteratively split communities based on the largest eigenvalue of the modularity matrix, certain nodes consistently emerge as central across multiple iterations and splits. 
 
 Nodes such as 0 (the karate instructor) and 33 (the club president) frequently appear in the top rankings for degree centrality, betweenness centrality, closeness centrality, and clustering coefficient, even as the graph is partitioned into finer communities. 
